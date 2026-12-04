@@ -48,6 +48,7 @@ I build systems that **see, decide and act** — from vision-guided robot arms t
 | 🎙️ | **[ONE FOR ALL — Voice Agent](https://github.com/thedgarg31/one-for-all-web)** | Voice-first assistant that plans and runs tasks in your browser, with approval before risky actions | `Next.js 16` `React 19` `LangGraph` `Pipecat` `Playwright` |
 | 🔍 | **[EssayLens — Interpretable AI-Text Detection](https://github.com/thedgarg31/essaylens-ai-detector)** | 9 interpretable features + logistic regression; 84% test acc, 86.2% leave-one-prompt-out; 357 tests | `Python` `scikit-learn` `FastAPI` `React` |
 | 🩺 | **[PaperDoc — Explainable Maternal-Health AI](https://github.com/thedgarg31/paperdoc)** | Distils a neural net into a printable fuzzy rulebook; NSGA-II Pareto frontier of rules vs. agreement · [live demo](https://paperdoc-mh.onrender.com) | `NumPy` `Fuzzy logic` `NSGA-II` `React` `Express` |
+| 📈 | **[orderbook-engine — Low-Latency Matching Engine](https://github.com/thedgarg31/orderbook-engine)** | C++20 limit order book: price-time priority, O(1) cancel, zero hot-path allocation; 16M mixed ops/s, p99 < 0.5 µs on CI; fuzzed against a reference book, ASan/UBSan | `C++20` `CMake` `GoogleTest` `Google Benchmark` |
 
 <details>
 <summary><b>More projects</b></summary>
