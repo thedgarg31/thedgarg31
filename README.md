@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://thedgarg31.github.io"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/daksh-garg-a81a54287/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:dgav3105@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://leetcode.com/u/thedgarg31/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
@@ -20,7 +21,7 @@ I build systems that **see, decide and act** — from vision-guided robot arms t
 
 - 🤖 **Robotics & RL** — vision-guided grasping on a Kassow 7-DOF arm (ROS2, YOLO11, RealSense, SAC in MuJoCo); research manuscript in preparation
 - 🧠 **AI / ML** — LangGraph agents, interpretable ML, evolutionary optimisation (NSGA-II), evaluation done properly (leakage-free splits, cross-prompt tests)
-- ⚙️ **Software engineering** — FastAPI backends, webhooks, CI/CD, and test suites that actually catch bugs (21 → 164 tests at Winnio)
+- ⚙️ **Software engineering** — FastAPI backends, webhooks, CI/CD, and test suites that actually catch bugs (21 → 164 tests at WINNIIO)
 - 📈 **Interested in** — research internships, AI/ML engineering, SDE, and quantitative / low-latency systems
 
 ---
@@ -30,7 +31,7 @@ I build systems that **see, decide and act** — from vision-guided robot arms t
 **Research Intern — Robotics & AI** · *Eastern International University, Vietnam* · May – Jul 2026
 > Vision-guided grasping pipeline for a Kassow 7-DOF arm: YOLO11s on Intel RealSense D435 frames → 2D-to-3D projection with a 5×5 depth ROI and deque smoothing → ROS2 Humble control nodes. SAC grasping experiments in MuJoCo. → [`KASSOW`](https://github.com/thedgarg31/KASSOW)
 
-**Software Engineering Intern** · *WINNIO AB (LifeAtlas Platform)* · May – Jul 2026
+**Software Engineering Intern** · *WINNIIO AB (LifeAtlas Platform)* · May – Jul 2026
 > 7-node LangGraph recommendation pipeline behind FastAPI that always returns 3 cards, even when the LLM or Supabase fails. Grew pytest suite from 21 → 164 tests (63/63 integration), built an HMAC-SHA256 verified webhook, merged 12 PRs; ranked **2nd of 32 interns**. → [`lpi-platform`](https://github.com/thedgarg31/lpi-platform)
 
 **Open Source Contributor** · *JWOC, GSSoC, community projects* · 2025 – 2026
@@ -100,7 +101,7 @@ I build systems that **see, decide and act** — from vision-guided robot arms t
 ### 🏆 Achievements
 
 - 🎓 **Amazon ML Summer School 2025** — selected participant
-- 🥈 **Ranked 2nd of 32 interns** at WINNIO AB (rated 9.5/10)
+- 🥈 **Ranked 2nd of 32 interns** at WINNIIO AB (rated 9.5/10)
 - 🌏 **International research internship** — Eastern International University, Vietnam
 - 🇰🇷 **KOSME Korean Business Culture Programme** — one of 51 certified out of 200
 - 🧑‍💻 Hackathons: Samsung EnnovateX, Gradium × TensorTonic Voice Challenge, CyberCup, PSB Hackathon
