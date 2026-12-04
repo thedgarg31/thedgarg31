@@ -46,7 +46,7 @@ I build systems that **see, decide and act** — from vision-guided robot arms t
 | 🧠 | **[LifeAtlas LPI — Agentic Recommendation Engine](https://github.com/thedgarg31/lpi-platform)** | Fault-tolerant 7-node LangGraph pipeline with guaranteed fallback, HMAC webhooks, 164 tests | `FastAPI` `LangGraph` `Supabase` `pytest` |
 | 🎙️ | **[ONE FOR ALL — Voice Agent](https://github.com/thedgarg31/one-for-all-web)** | Voice-first assistant that plans and runs tasks in your browser, with approval before risky actions | `Next.js 16` `React 19` `LangGraph` `Pipecat` `Playwright` |
 | 🔍 | **[EssayLens — Interpretable AI-Text Detection](https://github.com/thedgarg31/essaylens-ai-detector)** | 9 interpretable features + logistic regression; 84% test acc, 86.2% leave-one-prompt-out; 357 tests | `Python` `scikit-learn` `FastAPI` `React` |
-| 🩺 | **[PaperDoc — Explainable Maternal-Health AI](https://paperdoc-mh.onrender.com)** | Distils a neural net into a printable fuzzy rulebook; NSGA-II Pareto frontier of rules vs. agreement | `NumPy` `Fuzzy logic` `NSGA-II` `React` `Express` |
+| 🩺 | **[PaperDoc — Explainable Maternal-Health AI](https://github.com/thedgarg31/paperdoc)** | Distils a neural net into a printable fuzzy rulebook; NSGA-II Pareto frontier of rules vs. agreement · [live demo](https://paperdoc-mh.onrender.com) | `NumPy` `Fuzzy logic` `NSGA-II` `React` `Express` |
 
 <details>
 <summary><b>More projects</b></summary>
