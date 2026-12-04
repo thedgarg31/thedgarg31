@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Daksh Garg 👋</h1>
 
 <p align="center">
-  <b>AI / ML Engineer · Robotics Researcher · Software Engineer</b><br/>
+  <b>Software Engineering · Applied AI · Robotics</b><br/>
   B.Tech CSE (Data Science) @ Amity University &nbsp;·&nbsp; BS Data Science @ IIT Madras
 </p>
 
@@ -22,7 +22,11 @@ I build systems that **see, decide and act** — from vision-guided robot arms t
 - 🤖 **Robotics & RL** — vision-guided grasping on a Kassow 7-DOF arm (ROS2, YOLO11, RealSense, SAC in MuJoCo); research manuscript in preparation
 - 🧠 **AI / ML** — LangGraph agents, interpretable ML, evolutionary optimisation (NSGA-II), evaluation done properly (leakage-free splits, cross-prompt tests)
 - ⚙️ **Software engineering** — FastAPI backends, webhooks, CI/CD, and test suites that actually catch bugs (21 → 164 tests at WINNIIO)
-- 📈 **Interested in** — research internships, AI/ML engineering, SDE, and quantitative / low-latency systems
+- 📈 **Systems** — a C++20 order-book matching engine: 16.4M ops/s, 111 ns p50 latency, zero hot-path allocations
+
+**How I work:** I ask *why* before I change anything, leave code better tested than I found it, and say clearly what I built versus what the team built.
+
+**Beyond code:** chess, guitar, reading, the gym and trekking · English & Hindi, learning Korean, French and Sanskrit.
 
 ---
 
@@ -106,7 +110,7 @@ I build systems that **see, decide and act** — from vision-guided robot arms t
 - 🌏 **International research internship** — Eastern International University, Vietnam
 - 🇰🇷 **KOSME Korean Business Culture Programme** — one of 51 certified out of 200
 - 🧑‍💻 Hackathons: Samsung EnnovateX, Gradium × TensorTonic Voice Challenge, CyberCup, PSB Hackathon
-- 📜 Hands-on AI for Real-World Applications (IIT Kharagpur) · Generative AI Agents (IIT Bombay) · Python for Data Science (NPTEL, IIT Madras)
+- 📜 Hands-on AI for Real-World Applications (IIT Kharagpur) · Generative AI Agents (IIT Bombay) · Python for Data Science (NPTEL, IIT Madras) · DSA in C++ (Coding Ninjas) — [all certifications](https://thedgarg31.github.io/certifications/)
 
 ---
 
