@@ -111,8 +111,8 @@ I build systems that **see, decide and act** — from vision-guided robot arms t
 ### 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=thedgarg31&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thedgarg31&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thedgarg31&theme=tokyonight"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thedgarg31&theme=tokyonight"/>
 </p>
 
 <p align="center">
