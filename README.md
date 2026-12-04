@@ -1,192 +1,124 @@
-<!-- ========================= HEADER ========================= -->
+<h1 align="center">Hi, I'm Daksh Garg 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=900&lines=Hi+👋,+I'm+Daksh+Garg;AI+Engineer;Software+Developer;Robotics+Researcher;Computer+Vision+Enthusiast;Open+Source+Contributor" />
+  <b>AI / ML Engineer · Robotics Researcher · Software Engineer</b><br/>
+  B.Tech CSE (Data Science) @ Amity University &nbsp;·&nbsp; BS Data Science @ IIT Madras
 </p>
-
-<h3 align="center">
-AI Engineer • Software Developer • Robotics Researcher • Open Source Contributor
-</h3>
 
 <p align="center">
-  <a href="https://github.com/thedgarg31?tab=followers">
-    <img src="https://img.shields.io/github/followers/thedgarg31?label=Followers&style=social" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=thedgarg31&label=Profile%20Views&color=0e75b6&style=flat" />
+  <a href="https://www.linkedin.com/in/daksh-garg-a81a54287/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:dgav3105@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/thedgarg31/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <img src="https://komarev.com/ghpvc/?username=thedgarg31&label=Profile%20views&color=0e75b6&style=for-the-badge"/>
 </p>
 
 ---
 
-# 👨‍💻 About Me
+### 🧭 About me
 
-🎓 B.Tech CSE (Data Science) at **Amity University**  
-📚 BS in Data Science at **IIT Madras**
+I build systems that **see, decide and act** — from vision-guided robot arms to fault-tolerant LLM agent pipelines.
 
-I enjoy building intelligent software by combining **Artificial Intelligence, Robotics, Computer Vision, Software Engineering, and Full-Stack Development**. Passionate about solving real-world problems through research, open source, and scalable systems.
-
----
-
-# 🛠️ Tech Stack
-
-### 💻 Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,java,rust,javascript,mysql" />
-</p>
-
-### 🤖 AI / ML
-
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
-</p>
-
-**Also Experienced In**
-
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- Reinforcement Learning
-- LangChain
-- LLMs
-- YOLO
-- ROS2
-- MuJoCo
-
-### 🌐 Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,flask,django" />
-</p>
-
-### 🗄️ Database & DevOps
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,aws,git,github,linux" />
-</p>
+- 🤖 **Robotics & RL** — vision-guided grasping on a Kassow 7-DOF arm (ROS2, YOLO11, RealSense, SAC in MuJoCo); research manuscript in preparation
+- 🧠 **AI / ML** — LangGraph agents, interpretable ML, evolutionary optimisation (NSGA-II), evaluation done properly (leakage-free splits, cross-prompt tests)
+- ⚙️ **Software engineering** — FastAPI backends, webhooks, CI/CD, and test suites that actually catch bugs (21 → 164 tests at Winnio)
+- 📈 **Interested in** — research internships, AI/ML engineering, SDE, and quantitative / low-latency systems
 
 ---
 
-# 💼 Experience
+### 💼 Experience
 
-🇻🇳 **Research Intern – Robotics & AI**  
-Eastern International University, Vietnam
+**Research Intern — Robotics & AI** · *Eastern International University, Vietnam* · May – Jul 2026
+> Vision-guided grasping pipeline for a Kassow 7-DOF arm: YOLO11s on Intel RealSense D435 frames → 2D-to-3D projection with a 5×5 depth ROI and deque smoothing → ROS2 Humble control nodes. SAC grasping experiments in MuJoCo. → [`KASSOW`](https://github.com/thedgarg31/KASSOW)
 
-💻 **Software Engineering Intern**  
-Winnio
+**Software Engineering Intern** · *WINNIO AB (LifeAtlas Platform)* · May – Jul 2026
+> 7-node LangGraph recommendation pipeline behind FastAPI that always returns 3 cards, even when the LLM or Supabase fails. Grew pytest suite from 21 → 164 tests (63/63 integration), built an HMAC-SHA256 verified webhook, merged 12 PRs; ranked **2nd of 32 interns**. → [`lpi-platform`](https://github.com/thedgarg31/lpi-platform)
 
-🌍 **Open Source Contributor**
-
-- GirlScript Summer of Code
-- JGEC Winter of Code
-- Community Projects
+**Open Source Contributor** · *JWOC, GSSoC, community projects* · 2025 – 2026
+> Merged PRs in [namel3ss](https://github.com/namel3ss-Ai/namel3ss/pull/24) (AI-native language), [CinderPeak](https://github.com/SharonIV0x86/CinderPeak/pull/35) (C++ graph library), [SIPNET](https://github.com/PecanProject/sipnet/pull/60) and more.
 
 ---
 
-# 🚀 Featured Projects
+### 🚀 Featured projects
 
-| Project | Description |
-|---------|-------------|
-| 🤖 **LifeAtlas Platform** | AI recommendation engine built with FastAPI, LangGraph, PostgreSQL and LLM-based orchestration. |
-| 🦾 **KASSOW – Vision-Based Robotic Grasping** | Intelligent robotic grasping using ROS2, YOLO, Intel RealSense, MuJoCo and Reinforcement Learning. |
-| 💻 **Winnio** | Backend engineering, REST APIs, testing, debugging and production-ready software development. |
-| 🌍 **namel3ss AI** | Open-source contributions involving Rust systems, CI/CD, accessibility, SEO and UI improvements. |
+| | Project | What it is | Stack |
+|:-:|---|---|---|
+| 🦾 | **[KASSOW — Vision-Guided Robotic Grasping](https://github.com/thedgarg31/KASSOW)** | Perception → 3D localisation → grasp on a real 7-DOF arm; SAC & PPO policies trained in MuJoCo | `ROS2` `YOLO11` `RealSense` `MuJoCo` `SB3` |
+| 🧠 | **[LifeAtlas LPI — Agentic Recommendation Engine](https://github.com/thedgarg31/lpi-platform)** | Fault-tolerant 7-node LangGraph pipeline with guaranteed fallback, HMAC webhooks, 164 tests | `FastAPI` `LangGraph` `Supabase` `pytest` |
+| 🎙️ | **[ONE FOR ALL — Voice Agent](https://github.com/thedgarg31/one-for-all-web)** | Voice-first assistant that plans and runs tasks in your browser, with approval before risky actions | `Next.js 16` `React 19` `LangGraph` `Pipecat` `Playwright` |
+| 🔍 | **[EssayLens — Interpretable AI-Text Detection](https://github.com/thedgarg31/essaylens-ai-detector)** | 9 interpretable features + logistic regression; 84% test acc, 86.2% leave-one-prompt-out; 357 tests | `Python` `scikit-learn` `FastAPI` `React` |
+| 🩺 | **[PaperDoc — Explainable Maternal-Health AI](https://paperdoc-mh.onrender.com)** | Distils a neural net into a printable fuzzy rulebook; NSGA-II Pareto frontier of rules vs. agreement | `NumPy` `Fuzzy logic` `NSGA-II` `React` `Express` |
+
+<details>
+<summary><b>More projects</b></summary>
+
+<br/>
+
+| Project | Description | Stack |
+|---|---|---|
+| [Coy Discover](https://github.com/thedgarg31/coy-discover-assignment) | Swipe-based discovery with double-blind mutual matching, full test suite | Next.js, TypeScript, Prisma, Playwright |
+| [StoryScape](https://github.com/thedgarg31/starry-tales-adventure) | Interactive reading platform for kids — 25+ stories, narration, streaks · [live](https://starry-tales-adventure.vercel.app) | React, TypeScript, Vite, Tailwind |
+| [Reel vs Non-Reel Traffic Classifier](https://github.com/thedgarg31/VideoTrafficClassifier) | Samsung EnnovateX 2025: real-time on-device classification of video vs non-video traffic | Python, ML, Kotlin (Android) |
+| [LPI Life Agent](https://github.com/thedgarg31/lpi-life-agent) | Explainable agent applying SMILE methodology via MCP tools and a local LLM | Python, Ollama, MCP |
+| [Legal AI Platform](https://github.com/thedgarg31/legal-affairs-platform-app) | Legal document upload, risk analysis and lawyer discovery | Node.js, Express, MongoDB, Python |
+| [Pet Adoption System](https://github.com/thedgarg31/adopt-now-app) | Full-stack adoption platform with JWT auth and favourites | React, Express, PostgreSQL |
+| [Sankalp Insurance Management](https://github.com/thedgarg31/SANKALP) | Insurance management system (DBMS course project) | Node.js, Express, SQL |
+| [Flight Booking DB](https://github.com/thedgarg31/DBMSFILE) · [University DB](https://github.com/thedgarg31/DBMS-2) | Relational schema design + Streamlit front ends | SQL, SQLite, Streamlit |
+
+</details>
 
 ---
 
-# 🌱 Currently Learning
+### 🌍 Open source
 
-- Advanced Data Structures & Algorithms
-- AI Agents & LLM Applications
-- Reinforcement Learning
-- System Design
-- Cloud & DevOps
+| Project | Contribution |
+|---|---|
+| [namel3ss-Ai/namel3ss](https://github.com/namel3ss-Ai/namel3ss) | [#24](https://github.com/namel3ss-Ai/namel3ss/pull/24) deterministic empty states for lists & tables · [#40](https://github.com/namel3ss-Ai/namel3ss/pull/40) badge UI component in the DSL (parser, manifest, tests) |
+| [LifeAtlas/lpi-platform](https://github.com/LifeAtlas/lpi-platform) | [#33](https://github.com/LifeAtlas/lpi-platform/pull/33) agent orchestration pipeline · [#42](https://github.com/LifeAtlas/lpi-platform/pull/42) E2E integration tests · [#53](https://github.com/LifeAtlas/lpi-platform/pull/53) ZeroClaw HMAC webhook |
+| [SharonIV0x86/CinderPeak](https://github.com/SharonIV0x86/CinderPeak) | [#35](https://github.com/SharonIV0x86/CinderPeak/pull/35) CI pipeline & pre-commit hooks for a C++ graph library |
+| [OFA-Labs/one-for-all-web](https://github.com/OFA-Labs/one-for-all-web) | [#9](https://github.com/OFA-Labs/one-for-all-web/pull/9) Caps Lock agent extension, 3× faster voice orb |
+| [PecanProject/sipnet](https://github.com/PecanProject/sipnet) | [#60](https://github.com/PecanProject/sipnet/pull/60) contribution guidelines for an ecosystem model in C |
+| GSSoC '25 | Merged features in Codify, Flavor-ai, Housify, VIDEO_MEET, fash-ai-agent, skillup-tracker and more |
 
 ---
 
-# 📊 GitHub Statistics
+### 🛠️ Tech stack
+
+**Languages** &nbsp; ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+
+**AI / ML** &nbsp; ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-00FFFF?logo=yolo&logoColor=black) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+
+**Robotics** &nbsp; ![ROS2](https://img.shields.io/badge/ROS2_Humble-22314E?logo=ros&logoColor=white) ![MuJoCo](https://img.shields.io/badge/MuJoCo-0B5FFF) ![RealSense](https://img.shields.io/badge/Intel_RealSense-0071C5?logo=intel&logoColor=white) ![RL](https://img.shields.io/badge/RL-SAC_·_PPO-6A1B9A)
+
+**Backend** &nbsp; ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+
+**Frontend** &nbsp; ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
+
+**Data & DevOps** &nbsp; ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
+
+---
+
+### 🏆 Achievements
+
+- 🎓 **Amazon ML Summer School 2025** — selected participant
+- 🥈 **Ranked 2nd of 32 interns** at WINNIO AB (rated 9.5/10)
+- 🌏 **International research internship** — Eastern International University, Vietnam
+- 🇰🇷 **KOSME Korean Business Culture Programme** — one of 51 certified out of 200
+- 🧑‍💻 Hackathons: Samsung EnnovateX, Gradium × TensorTonic Voice Challenge, CyberCup, PSB Hackathon
+- 📜 Hands-on AI for Real-World Applications (IIT Kharagpur) · Generative AI Agents (IIT Bombay) · Python for Data Science (NPTEL, IIT Madras)
+
+---
+
+### 📊 GitHub activity
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=thedgarg31&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=thedgarg31&theme=tokyonight&hide_border=true"/>
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=thedgarg31&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thedgarg31&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 </p>
 
-
----
-
-# 🐍 Contribution Snake
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/thedgarg31/thedgarg31/output/github-contribution-grid-snake-dark.svg" alt="snake animation"/>
+  <a href="https://leetcode.com/u/thedgarg31/"><img src="https://leetcard.jacoblin.cool/thedgarg31?theme=dark&font=Nunito&ext=heatmap"/></a>
 </p>
 
-
----
-
-# 📈 Contribution Graph
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thedgarg31&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
-# 💡 Profile Summary
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thedgarg31&theme=tokyonight"/>
-</p>
-
----
-
-# 🏅 LeetCode
-
-<p align="center">
-  <a href="https://leetcode.com/u/thedgarg31/">
-    <img src="https://leetcard.jacoblin.cool/thedgarg31?theme=dark&font=Nunito&ext=contest"/>
-  </a>
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=thedgarg31&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8"/>
-
-</p>
-
----
-
-# 🤝 Connect With Me
-
-<p align="center">
-
-<a href="mailto:dgav3105@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/daksh-garg-a81a54287/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/thedgarg31" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/u/thedgarg31/" target="_blank">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-
-⭐ **"Building intelligent systems, one commit at a time."**
-
+  <img src="https://raw.githubusercontent.com/thedgarg31/thedgarg31/output/github-contribution-grid-snake-dark.svg" alt="contribution snake"/>
 </p>
