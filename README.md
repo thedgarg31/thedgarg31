@@ -21,7 +21,7 @@ I build systems that **see, decide and act** — from vision-guided robot arms t
 - 🤖 **Robotics & RL** — vision-guided grasping on a Kassow 7-DOF arm (ROS2, YOLO11, RealSense, SAC in MuJoCo); research manuscript in preparation
 - 🧠 **AI / ML** — LangGraph agents, interpretable ML, evolutionary optimisation (NSGA-II), evaluation done properly (leakage-free splits, cross-prompt tests)
 - ⚙️ **Software engineering** — FastAPI backends, webhooks, CI/CD, and test suites that actually catch bugs (21 → 164 tests at WINNIIO)
-- 📈 **Systems** — a C++20 order-book matching engine: 16.4M ops/s, 111 ns p50 latency, zero hot-path allocations
+- 📈 **Systems & quant** — a C++20 order-book matching engine (16.4M ops/s, 111 ns p50, lock-free SPSC feed queue) and an RL market maker trained against it, benchmarked against Avellaneda–Stoikov
 
 **How I work:** I ask *why* before I change anything, leave code better tested than I found it, and say clearly what I built versus what the team built.
 
@@ -51,7 +51,8 @@ I build systems that **see, decide and act** — from vision-guided robot arms t
 | 🎙️ | **[ONE FOR ALL — Voice Agent](https://github.com/thedgarg31/one-for-all-web)** | Voice-first assistant that plans and runs tasks in your browser, with approval before risky actions. Team project; I built the voice pipeline | `Next.js 16` `React 19` `LangGraph` `Pipecat` `Playwright` |
 | 🔍 | **[EssayLens — Interpretable AI-Text Detection](https://github.com/thedgarg31/essaylens-ai-detector)** | 9 interpretable features + logistic regression; 84% test acc, 86.2% leave-one-prompt-out; 357 tests | `Python` `scikit-learn` `FastAPI` `React` |
 | 🩺 | **[PaperDoc — Explainable Maternal-Health AI](https://github.com/thedgarg31/paperdoc)** | Distils a neural net into a printable fuzzy rulebook; NSGA-II Pareto frontier of rules vs. agreement Team of three; I built the fuzzy engine, frontend, API and PDF cards · [demo](https://paperdoc-mh.onrender.com) (free hosting; may need a minute to wake)  | `NumPy` `Fuzzy logic` `NSGA-II` `React` `Express` |
-| 📈 | **[orderbook-engine — Low-Latency Matching Engine](https://github.com/thedgarg31/orderbook-engine)** | C++20 limit order book: price-time priority, O(1) cancel, zero hot-path allocation; 16.4M mixed ops/s and 111 ns p50 per limit order on a shared CI runner; fuzzed against a reference book, ASan/UBSan | `C++20` `CMake` `GoogleTest` `Google Benchmark` |
+| 🤖 | **[lob-rl-market-maker — RL Market Maker on a C++ Order Book](https://github.com/thedgarg31/lob-rl-market-maker)** | Soft Actor-Critic market maker trained against my own matching engine (pybind11) in a simulated market with informed traders. On 50 held-out sessions: highest mean PnL (617 vs 520 ticks for Avellaneda–Stoikov) and smallest inventory, while Avellaneda–Stoikov kept the better Sharpe (4.13 vs 3.52). Order-flow model: 44.1% vs 36.6% (majority) on 3-class direction | `C++20` `pybind11` `PyTorch` `Stable-Baselines3` `Gymnasium` |
+| 📈 | **[orderbook-engine — Low-Latency Matching Engine](https://github.com/thedgarg31/orderbook-engine)** | C++20 limit order book: price-time priority, O(1) cancel, zero hot-path allocation; 16.4M mixed ops/s and 111 ns p50 per limit order on a shared CI runner. Lock-free SPSC queue (acquire/release, ThreadSanitizer in CI); measured 11.4x false-sharing and 7.9x branch-misprediction slowdowns | `C++20` `std::atomic` `CMake` `GoogleTest` `Google Benchmark` |
 
 <details>
 <summary><b>More projects</b></summary>
